@@ -1,18 +1,25 @@
- <div align="center">
+<div align="center">
 
-# 🏁 STINTLAB
+<p><sub>IBTRIZ.EXE / PROJECT 001 · MOTORSPORT SYSTEMS</sub></p>
+
+# STINTLAB
 
 ### Race Strategy Simulator
 
-*A data-driven approach to motorsport race strategy.*
+*From race data to strategic decisions.*
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1200&color=74A8FD&center=true&vCenter=true&width=520&lines=ANALYZE.+SIMULATE.+COMPARE.;turning+race+data+into+strategy.;engineering+the+pit+wall." alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1400&color=74A8FD&center=true&vCenter=true&width=520&lines=ANALYZE.+SIMULATE.+COMPARE.;ENGINEERING+THE+PIT+WALL.;DATA+IN.+STRATEGY+OUT." alt="StintLab — Analyze, simulate, compare" />
 
-[English](#english) · [Português](#português)
+<p>
+  <img src="https://img.shields.io/badge/STATUS-PLANNING-74A8FD?style=flat-square&labelColor=0A0A0F" alt="Status: Planning" />
+  <img src="https://img.shields.io/badge/FOCUS-BACKEND-74A8FD?style=flat-square&labelColor=0A0A0F" alt="Focus: Backend" />
+  <img src="https://img.shields.io/badge/LANGUAGE-JAVA-74A8FD?style=flat-square&labelColor=0A0A0F&logo=openjdk&logoColor=74A8FD" alt="Java" />
+  <img src="https://img.shields.io/badge/DOMAIN-MOTORSPORT-74A8FD?style=flat-square&labelColor=0A0A0F" alt="Motorsport" />
+</p>
 
-![Status](https://img.shields.io/badge/STATUS-PLANNING-74A8FD?style=for-the-badge)
-![Java](https://img.shields.io/badge/JAVA-0A0A0F?style=for-the-badge&logo=openjdk&logoColor=74A8FD)
-![License](https://img.shields.io/badge/LICENSE-TBD-0A0A0F?style=for-the-badge&labelColor=0A0A0F)
+<p><b>Backend engineering · Race strategy · Data integration</b></p>
+
+[English](#english) · [Português](#português) · [Architecture](#architecture)
 
 </div>
 
